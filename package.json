@@ -32,11 +32,11 @@
     "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.58.2",
     "@vitest/coverage-v8": "^4.1.12",
-    "eslint": "^10.0.2",
+    "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.1.8",
     "jsdoc": "^4.0.5",
     "prettier": "^3.8.1",
-    "vite": "^8.3.5",
+    "vite": "^8.4.5",
     "vitest": "^4.1.12"
   }
 }
